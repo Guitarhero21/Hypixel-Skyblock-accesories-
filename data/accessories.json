@@ -1,0 +1,7 @@
+[
+  { "name": "Speed", "tiers": ["SPEED_TALISMAN", "SPEED_RING", "SPEED_ARTIFACT"] },
+  { "name": "Feather", "tiers": ["FEATHER_TALISMAN", "FEATHER_RING", "FEATHER_ARTIFACT"] },
+  { "name": "Intimidation", "tiers": ["INTIMIDATION_TALISMAN", "INTIMIDATION_RING", "INTIMIDATION_ARTIFACT"] },
+  { "name": "Candy", "tiers": ["CANDY_TALISMAN", "CANDY_RING", "CANDY_ARTIFACT", "CANDY_RELIC"] },
+  { "name": "Bat", "tiers": ["BAT_TALISMAN", "BAT_RING", "BAT_ARTIFACT"] }
+]

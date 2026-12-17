@@ -1,0 +1,46 @@
+/* Einfaches, dunkles Grundlayout – nach Belieben anpassen */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #1b1d23;
+  color: #e8e8e8;
+}
+
+main {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+h1 { color: #f5c542; }
+.hint { color: #9aa0aa; }
+
+form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+input, select, button {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #3a3d46;
+  background: #262931;
+  color: inherit;
+  font-size: 1rem;
+}
+
+input { flex: 1; min-width: 180px; }
+
+button {
+  background: #f5c542;
+  color: #1b1d23;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#status.error { color: #ff6b6b; }
+
+ul { padding-left: 20px; }
+li { margin: 4px 0; }
+.item-id { color: #9aa0aa; font-family: monospace; }

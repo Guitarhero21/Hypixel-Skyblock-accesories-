@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyBlock Max Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>SkyBlock Max Checker</h1>
+    <p class="hint">Gib deinen Minecraft-Namen ein und sieh, welche Accessories dir noch fehlen.</p>
+
+    <!-- Eingabe -->
+    <form id="search-form">
+      <input id="name-input" type="text" placeholder="Minecraft-Name" required />
+      <select id="profile-select" hidden></select>
+      <button type="submit">Prüfen</button>
+    </form>
+
+    <!-- Statusmeldungen (lädt…, Fehler) -->
+    <p id="status"></p>
+
+    <!-- Ergebnis -->
+    <section id="results" hidden>
+      <h2 id="summary"></h2>
+
+      <h3>Fehlt komplett</h3>
+      <ul id="missing-list"></ul>
+
+      <h3>Kann aufgewertet werden</h3>
+      <ul id="upgrade-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
