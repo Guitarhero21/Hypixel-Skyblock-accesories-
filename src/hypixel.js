@@ -1,11 +1,3 @@
-// =============================================================
-// hypixel.js – alle Anfragen an die Hypixel-API
-// Der Key wird im Header "API-Key" mitgeschickt und bleibt so
-// auf dem Server (der Browser sieht ihn nie).
-// Ein einfacher Cache verhindert, dass wir bei jedem Neuladen
-// erneut fragen – wichtig wegen der Rate-Limits.
-// =============================================================
-
 const { httpError } = require('./errors');
 
 const API_BASE = 'https://api.hypixel.net/v2';

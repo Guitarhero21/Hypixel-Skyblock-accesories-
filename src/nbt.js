@@ -1,11 +1,3 @@
-// =============================================================
-// nbt.js – Inventardaten entpacken
-// Hypixel liefert Inventare als: base64 → gzip → NBT
-// prismarine-nbt erkennt gzip selbst und entpackt es.
-// Ergebnis: eine einfache Liste wie
-//   [{ id: "SPEED_RING", name: "Speed Ring", count: 1 }, …]
-// =============================================================
-
 const nbt = require('prismarine-nbt');
 
 async function decodeItems(base64) {

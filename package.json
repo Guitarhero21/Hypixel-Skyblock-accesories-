@@ -1,5 +1,5 @@
 {
-  "name": "skyblock-max-checker",
+  "name": "skyblock-Accessories",
   "version": "0.1.0",
   "description": "Zeigt an, welche Accessories einem Hypixel-SkyBlock-Profil noch fehlen",
   "main": "server.js",

@@ -1,10 +1,3 @@
-// =============================================================
-// app.js – läuft im Browser
-// Schickt den Namen an UNSEREN Server (/api/check/…) – nie direkt
-// an Hypixel, damit der API-Key geheim bleibt – und zeigt das
-// Ergebnis an.
-// =============================================================
-
 const form = document.getElementById('search-form');
 const nameInput = document.getElementById('name-input');
 const profileSelect = document.getElementById('profile-select');

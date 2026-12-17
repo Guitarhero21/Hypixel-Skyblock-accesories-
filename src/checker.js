@@ -1,15 +1,3 @@
-// =============================================================
-// checker.js – die eigentliche "Max-Logik"
-// Vergleicht, was der Spieler hat, mit der Zielliste in
-// data/accessories.json.
-//
-// Jede "Familie" hat Stufen, z.B. Talisman → Ring → Artifact.
-// Nur die höchste Stufe zählt. Für jede Familie gibt es drei Fälle:
-//   - fehlt ganz          → missing
-//   - niedrige Stufe da   → upgradable
-//   - höchste Stufe da    → complete
-// =============================================================
-
 const families = require('../data/accessories.json');
 
 function checkAccessories(ownedIds) {

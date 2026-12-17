@@ -1,9 +1,3 @@
-// =============================================================
-// mojang.js – Spielername → UUID
-// Die Mojang-API braucht keinen Key.
-// Antwort z.B.: { "id": "28667672039044989b0019b14a2c34d6", "name": "Refraction" }
-// =============================================================
-
 const { httpError } = require('./errors');
 
 async function getUuid(name) {

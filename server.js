@@ -1,9 +1,3 @@
-// =============================================================
-// server.js – Einstiegspunkt
-// Startet den Webserver, liefert die Seite aus /public aus und
-// stellt die Schnittstelle /api/check/:name bereit.
-// =============================================================
-
 require('dotenv').config(); // liest .env und legt die Werte in process.env ab
 
 const path = require('path');
@@ -25,11 +19,6 @@ if (!process.env.HYPIXEL_API_KEY) {
 // Alles im Ordner "public" (index.html, style.css, app.js) wird direkt ausgeliefert.
 app.use(express.static(path.join(__dirname, 'public')));
 
-// -------------------------------------------------------------
-// GET /api/check/:name?profile=Mango
-// 1. Name → UUID   2. Profile laden   3. Inventare entpacken
-// 4. Mit Zielliste vergleichen   5. Ergebnis als JSON zurück
-// -------------------------------------------------------------
 app.get('/api/check/:name', async (req, res) => {
   try {
     // 1. Spielername → UUID
